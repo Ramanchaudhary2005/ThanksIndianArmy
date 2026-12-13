@@ -1,0 +1,161 @@
+[
+  {
+    "id": "vikram-batra",
+    "filename": "vikram-batra.webp",
+    "name": "Vikram Batra",
+    "credit": "Indian Army",
+    "license": "GODL-India (Commons tag); Indian Army reuse terms reviewed by Commons in 2016",
+    "source": "https://commons.wikimedia.org/wiki/File:Captain_Vikram_Batra_Portrait.jpg",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "changes": "Encoded WebP; resized if greater than 600 px"
+  },
+  {
+    "id": "bana-singh",
+    "filename": "bana-singh.webp",
+    "name": "Bana Singh",
+    "credit": "Shiv Aroor",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bana_Singh_PVC_(cropped).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Existing cropped version, encoded WebP"
+  },
+  {
+    "id": "sanjay-kumar",
+    "filename": "sanjay-kumar.webp",
+    "name": "Sanjay Kumar",
+    "credit": "Shiv Aroor",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sanjay_Kumar_PVC_(cropped).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Existing cropped version, encoded WebP"
+  },
+  {
+    "id": "yogendra-singh-yadav",
+    "filename": "yogendra-singh-yadav.webp",
+    "name": "Yogendra Singh Yadav",
+    "credit": "Shiv Aroor",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yogendra_Singh_Yadav_PVC_(cropped).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Existing cropped version, encoded WebP"
+  },
+  {
+    "id": "hangpan-dada",
+    "filename": "hangpan-dada.webp",
+    "name": "Hangpan Dada",
+    "credit": "Indian Army",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hangpan_Dada.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Encoded WebP; resized if greater than 600 px"
+  },
+  {
+    "id": "nirmal-jit-singh-sekhon",
+    "filename": "nirmal-jit-singh-sekhon.webp",
+    "name": "Nirmal Jit Singh Sekhon",
+    "credit": "Indian Air Force",
+    "license": "Indian government reuse terms reviewed by Commons in 2016; GODL-India on file page",
+    "source": "https://commons.wikimedia.org/wiki/File:FO_Nirmal_Jit_Singh.jpg",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "changes": "Encoded WebP"
+  },
+  {
+    "id": "piru-singh",
+    "filename": "piru-singh.webp",
+    "name": "Piru Singh",
+    "type": "Official illustrated portrait",
+    "credit": "Indian Army",
+    "license": "Indian Army reuse terms reviewed by Wikimedia Commons; GODL-India on file page",
+    "source": "https://commons.wikimedia.org/wiki/File:Company_Havildar_Piru_Singh_Portrait.jpg",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "changes": "Encoded WebP"
+  },
+  {
+    "id": "karam-singh",
+    "filename": "karam-singh.webp",
+    "name": "Karam Singh",
+    "type": "Official illustrated portrait",
+    "credit": "Indian Army",
+    "license": "Indian Army reuse terms reviewed by Wikimedia Commons; GODL-India on file page",
+    "source": "https://commons.wikimedia.org/wiki/File:Lance_Naik_Karam_Singh.jpg",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "changes": "Encoded WebP"
+  },
+  {
+    "id": "dhan-singh-thapa",
+    "filename": "dhan-singh-thapa.webp",
+    "name": "Dhan Singh Thapa",
+    "type": "Official illustrated portrait",
+    "credit": "Indian Army",
+    "license": "Indian Army reuse terms reviewed by Wikimedia Commons; GODL-India on file page",
+    "source": "https://commons.wikimedia.org/wiki/File:Major_Dhan_Singh_Thapa.jpg",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "changes": "Encoded WebP"
+  },
+  {
+    "id": "albert-ekka",
+    "filename": "albert-ekka.webp",
+    "name": "Albert Ekka",
+    "type": "Official illustrated portrait",
+    "credit": "Indian Army",
+    "license": "Indian Army reuse terms reviewed by Wikimedia Commons; GODL-India on file page",
+    "source": "https://commons.wikimedia.org/wiki/File:Lance_Naik_Albert_Ekka.jpg",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "changes": "Encoded WebP"
+  },
+  {
+    "id": "hoshiar-singh",
+    "filename": "hoshiar-singh.webp",
+    "name": "Hoshiar Singh",
+    "type": "Official illustrated portrait",
+    "credit": "Indian Army",
+    "license": "Indian Army reuse terms reviewed by Wikimedia Commons; GODL-India on file page",
+    "source": "https://commons.wikimedia.org/wiki/File:Major_Hoshiar_Singh.jpg",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "changes": "Encoded WebP"
+  },
+  {
+    "id": "arun-khetarpal",
+    "filename": "arun-khetarpal.webp",
+    "name": "Arun Khetarpal",
+    "type": "Official illustrated portrait",
+    "credit": "Indian Army",
+    "license": "Indian Army reuse terms reviewed by Wikimedia Commons; GODL-India on file page",
+    "source": "https://commons.wikimedia.org/wiki/File:Second_Lieutenant_Arun_Khetarpal.jpg",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "changes": "Encoded WebP"
+  },
+  {
+    "id": "gurbachan-singh-salaria",
+    "filename": "gurbachan-singh-salaria.webp",
+    "name": "Gurbachan Singh Salaria",
+    "type": "Official illustrated portrait",
+    "credit": "Indian Army",
+    "license": "Indian Army reuse terms reviewed by Wikimedia Commons; GODL-India on file page",
+    "source": "https://commons.wikimedia.org/wiki/File:Captain_Gurbachan_Singh_Salaria.jpg",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "changes": "Encoded WebP"
+  },
+  {
+    "id": "shaitan-singh",
+    "filename": "shaitan-singh.webp",
+    "name": "Shaitan Singh",
+    "type": "Official illustrated portrait",
+    "credit": "Indian Army",
+    "license": "Indian Army reuse terms reviewed by Wikimedia Commons; GODL-India on file page",
+    "source": "https://commons.wikimedia.org/wiki/File:Major_Shaitan_Singh.jpg",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "changes": "Encoded WebP"
+  },
+  {
+    "id": "abdul-hamid",
+    "filename": "abdul-hamid.webp",
+    "name": "Abdul Hamid",
+    "type": "Official illustrated portrait",
+    "credit": "Indian Army",
+    "license": "Indian Army reuse terms reviewed by Wikimedia Commons; GODL-India on file page",
+    "source": "https://commons.wikimedia.org/wiki/File:Havildar_Abdul_Hamid.jpg",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "changes": "Encoded WebP"
+  }
+]
